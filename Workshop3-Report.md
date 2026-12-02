@@ -1,9 +1,9 @@
 # Workshop 3 — REST API for the Training Institute
 
-**Name:** Ashish Pokhrel  
+**Name:** Sagun Gupta  
 **Module:** 6CS056 Full Stack Development  
 **Branch:** Workshop3  
-**GitHub URL:** https://github.com/Ashish-pokhrel2/TrainingInstitute/tree/Workshop3
+**GitHub URL:** https://github.com/Sagun-Guptaa/6CS056-Workshop/tree/Workshop3
 
 ## 1. Introduction
 
