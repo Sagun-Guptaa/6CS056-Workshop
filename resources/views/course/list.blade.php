@@ -1,4 +1,4 @@
-@extends('layouts.app')
+﻿@extends('layouts.app')
 
 @section('title', 'Courses')
 
@@ -33,7 +33,7 @@
                     <td>{{ $course->id }}</td>
                     <td>{{ $course->name }}</td>
                     <td>{{ $course->duration }}</td>
-                    <td>{{ number_format($course.fee, 2) }}</td>
+                    <td>{{ number_format($course->fee, 2) }}</td>
                     <td>{{ $course->difficulty }}</td>
                     <td>{{ $course->is_active ? 'Yes' : 'No' }}</td>
                     <td>
